@@ -1,0 +1,125 @@
+body, html {
+  margin: 0;
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff;
+  background: #121212;
+}
+
+.background-wrapper {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bg-curves {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.container {
+  position: relative;
+  background: #1c1c1c;
+  padding: 50px 30px 36px 30px;
+  border-radius: 16px;
+  box-shadow: 0 6px 32px 0 rgba(255, 0, 0, 0.20);
+  max-width: 420px;
+  width: 95vw;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 1;
+}
+
+h1 {
+  margin-bottom: 32px;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ff283c;
+  letter-spacing: 1px;
+}
+
+textarea#textInput {
+  width: 100%;
+  min-height: 70px;
+  font-size: 1.1rem;
+  padding: 12px 15px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+  border: 1.5px solid #ff283c;
+  background: #181818;
+  color: #ff283c;
+  resize: vertical;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+textarea#textInput:focus {
+  border-color: #ff5656;
+}
+
+select#language {
+  margin-bottom: 18px;
+  font-size: 1rem;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1.5px solid #ff283c;
+  background: #181818;
+  color: #ffd6d6;
+  width: 100%;
+}
+
+select#language:focus {
+  border-color: #ff5656;
+}
+
+button#translateBtn {
+  width: 100%;
+  font-size: 1rem;
+  padding: 13px 0;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #ff283c 60%, #c70027 100%);
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 2px 12px 0 rgba(255,40,60, 0.26);
+  margin-bottom: 28px;
+  text-shadow: 0 2px 8px #a00;
+  transition: background 0.2s, box-shadow 0.2s, transform 0.1s;
+  letter-spacing: 1px;
+}
+
+button#translateBtn:hover:not(:disabled) {
+  background: linear-gradient(90deg, #ff5656 60%, #b80023 100%);
+  box-shadow: 0 6px 18px 0 #ff283c66;
+  transform: scale(1.03);
+}
+
+button#translateBtn:disabled {
+  background: #2c000b;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+#result {
+  min-height: 35px;
+  font-size: 1.13rem;
+  color: #ff283c;
+  padding: 0 4px;
+  font-style: italic;
+  word-break: break-word;
+  text-align: center;
+  transition: color 0.22s;
+}

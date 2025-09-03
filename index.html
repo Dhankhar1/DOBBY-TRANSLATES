@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dobby Bold Translator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="background-wrapper">
+    <!-- Curved SVG background lines -->
+    <svg class="bg-curves" viewBox="0 0 800 600" preserveAspectRatio="none">
+      <path d="M0 100 C 150 200 350 0 800 150 L 800 600 L 0 600 Z" fill="#ff4d6d" opacity="0.15"/>
+      <path d="M0 300 C 250 400 550 100 800 350 L 800 600 L 0 600 Z" fill="#cc3366" opacity="0.12"/>
+    </svg>
+
+    <div class="container">
+      <h1>Dobby Bold Translator</h1>
+      <textarea id="textInput" placeholder="Type your text here..."></textarea>
+
+      <select id="language">
+        <option value="French">French</option>
+        <option value="Spanish">Spanish</option>
+        <option value="German">German</option>
+        <option value="Italian">Italian</option>
+        <option value="Portuguese">Portuguese</option>
+        <option value="Russian">Russian</option>
+        <option value="Chinese">Chinese (Simplified)</option>
+        <option value="Japanese">Japanese</option>
+        <option value="Korean">Korean</option>
+        <option value="Arabic">Arabic</option>
+        <option value="Hindi">Hindi</option>
+        <option value="Turkish">Turkish</option>
+      </select>
+
+      <button id="translateBtn">Translate</button>
+
+      <div id="result"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
